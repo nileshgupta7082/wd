@@ -1,0 +1,358 @@
+
+ /* --- CSS VARIABLES & RESET --- */
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #6091da;
+color: #1e55a6;
+line-height: 1.6;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+ul {
+list-style: none;
+}
+
+/* --- HEADER & NAV --- */
+header {
+background-color: #6091da;
+color: #0b0b0b;
+padding: 1rem 0;
+position: sticky;
+top: 0;
+z-index: 1000;
+box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
+}
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: rgb(255, 255, 255);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: blue;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(rgba(80, 55, 238, 0.8), rgba(100, 122, 161, 0.8)), url('https://santronix.com/images/products/images.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #06162d;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            align-items: center;
+            text-align: center;
+    
+        }
+
+        /* --- SECTIONS COMMON --- */
+        section {
+            padding: 4rem 0;
+            scroll-margin-top: 70px; /* Offset for sticky header */
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: rgb(36, 44, 157);
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: rgb(17, 26, 154);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        /* --- NEWS SECTION --- */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .news-card {
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .news-image {
+            height: 200px;
+            background-color: #d1a1a1;
+            background-size: cover;
+            width: 378px;
+            height: 200px;
+        }
+
+        .news-content {
+            padding: 1.5rem;
+        }
+
+        .news-date {
+            font-size: 0.85rem;
+            color: #014ac0;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .news-title {
+            font-size: 1.25rem;
+            color: black;
+            margin-bottom: 0.5rem;
+        }
+
+        .read-more {
+            color:rgb(63, 63, 221);
+            font-weight: bold;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        /* --- EVENTS SECTION --- */
+        .events-list {
+            background: whitesmoke;
+            border-radius: black;
+            box-shadow: 0px 0px 10px 5px rgba(68, 61, 61, 0.3);
+            overflow: hidden;
+        }
+
+        .event-item {
+            display: flex;
+            align-items: center;
+            padding: 1.5rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .event-item:last-child {
+            border-bottom: none;
+        }
+
+        .event-date-box {
+            background-color:   rgba(18, 114, 146, 0.584);
+            color: var(--white);
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            min-width: 80px;
+            margin-right: 20px;
+        }
+
+        .event-day {
+            font-size: 1.5rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .event-month {
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        .event-details h3 {
+            color: rgb(39, 39, 123);
+            margin-bottom: 5px;
+        }
+
+        .event-time {
+            font-size: 0.9rem;
+            color: #0c336e;
+        }
+
+        /* --- BUSINESS DIRECTORY --- */
+        #directory {
+            background-color: #fff;
+        }
+
+        .directory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .business-card {
+            background: rgb(246, 243, 243);
+            border: 1px solid #1a447b;
+            padding: 2rem;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .business-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .business-name {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--secondary-color);
+        }
+
+        .business-cat {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: var(--secondary-color);
+            color: rgb(25, 44, 209);
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        /* --- FORUM SECTION --- */
+        .forum-table-wrapper {
+            background: #dbe3f5;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            font-weight: normal;
+        }
+
+        tr {
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        tr:hover {
+            background-color: var(--accent-color);
+        }
+
+        .topic-title {
+            color: var(--primary-color);
+            font-weight: bold;
+            display: block;
+        }
+
+        .topic-meta {
+            font-size: 0.85rem;
+            color: #718096;
+        }
+
+        .new-topic-btn {
+            display: block;
+            width: fit-content;
+            margin: 20px auto 0;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: rgba(66, 66, 97, 0.5);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .footer-content p {
+            margin-bottom: 5px;
+            color: #060c14;
+        }
+
+        /* --- RESPONSIVE --- */
+@media (max-width: 780px) {
+.nav-links {
+display: none; /* Hidden for simplicity in this CSS-only demo */
+}
+            
+.hero h1 {
+font-size: 2rem;
+}
+            
+.event-item {
+flex-direction: column;
+text-align: center;
+}
+           
+.event-date-box {
+margin-right: 0;
+margin-bottom: 10px;
+}
+        }
